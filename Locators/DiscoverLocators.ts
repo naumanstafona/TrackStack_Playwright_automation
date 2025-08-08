@@ -1,0 +1,61 @@
+export const DiscoverLocators = {
+  //These Locators are Related to Inbox Section.
+  discoverheadingLocator : "//h4[normalize-space(text())='Discover']",
+  inboxesExplorerSectionLocator: "//div[normalize-space(text())='Inbox Explorer']",
+  advancedSearchSectionLocator: "//div[normalize-space(text())='Advanced Search']",
+  genresSectionLocator: "//div[normalize-space(text())='Genres']",
+  studiosSectionlocator: "//div[normalize-space(text())='Studios']",
+  favouritesSectionLocator: "//div[normalize-space(text())='Favourites']",
+  searchFieldLocator: "//input[@placeholder='Search...']",
+  searchedUserInSearchedField:"//span[normalize-space(text())='Automation User Personalj' or normalize-space(text())='Automation User Personal']",
+  sendTrackButtonOnUserProfile: "//div[normalize-space(text())='Send tracks']",
+  addButtonLocator: "//div[normalize-space(text())='Remove'] | //button[contains(.,'Add')]",
+  removeButtonLocator: "//div[normalize-space(text())='Remove'] | //button[contains(.,'Add')]",
+  searchedInbox:"//span[contains(.,'Automation User Personal')]",
+  allTypesDropDownLocator: "//span[contains(translate(normalize-space(), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'all type')]",
+  labelTypeinDropdownLocator: "//span[normalize-space(text())='Label']",
+  personalTypeinDropdownlocator: "//span[normalize-space(text())='Personal']",
+  allGenresDropdownLocator: "//span[normalize-space(text())='All Genres']",
+  allCountriesDropdownLocator: "//span[normalize-space(text())='All Countries']",
+  sortingDropdown: "//button[@title='Sort options']",
+  firstSendButtonInGrid: "(//button[contains(@class,'flex items-center')]/following-sibling::button)[1]",
+  firstPlusButtonInGrid: "(//button[contains(@class,'flex items-center text-xs text-grunge border border-grunge10 border-solid px-2 py-1.5 rounded-sm whitespace-nowrap')])[1]",
+  clearButtonlocator: "//div[contains(text(),'Clear')]",
+  closeIconLocator: "(//button[@aria-label='Close modal'])[1]",
+  
+
+  //These locators are related to Collections section
+  advancedSearchHeadingLocator: "//h1[normalize-space(text())='Advanced Search']",
+  moreLikeBasedOnSubmissionLocator: "//h3[contains(.,'More like')]",
+  collectionsHeadingLocator: "//h3[contains(.,'CollectionsBased on your genres')]",
+  // yourBestChancesHeadingLocator: "//h3[normalize-space(text())='Your Best Chances']",
+  madeForYouHeadingLocator:"//h3[normalize-space(text())='Made for You']",
+  trendingNowHeadingLocator: "//h3[normalize-space(text())='Trending Now']",
+  // risingStarsHeadingLocator:"//h3[normalize-space(text())='Rising Stars']",
+  firstCardOnCollectionPage: "(//div[@class='sc-jlGgGc ibHyRP']//div)[3]",
+  connectHeadingOnOpenedCard: "//h2[normalize-space(text())='Connect']",
+  cardCloseIcon: "//button[contains(@class,'hover:bg-grunge5 p-1')]",
+  exploreBeyondHeadingLocator: "//h3[contains(.,'Explore Beyond')]",
+
+  //These Locators are related to Genres Section
+  afroHouseGenreLocator: "//span[normalize-space(text())='Afro House']",
+  bassHouseGenreLocator: "//span[normalize-space(text())='Bass House']",
+  danceElectroPopGenreLocator: "//span[normalize-space(text())='Dance Electro Pop']",
+  deepHouseGenreLocator: "//span[normalize-space(text())='Deep House']",
+  drumAndBassGenreLocator:"//span[normalize-space(text())='Drum & Bass']",
+  electronicaGenreLocator:"//span[normalize-space(text())='Electronica']",
+  funckyHouseGenreLocator: "//span[normalize-space(text())='Funky House']",
+  houseGenreLocator:"//span[normalize-space(text())='House']",
+  indieDanceGenreLocator: "//span[normalize-space(text())='Indie Dance']",
+  melodicHouseandTechnoGenreLocator: "//span[normalize-space(text())='Melodic House & Techno']",
+  minimalDeepTechGenreLocator: "//span[normalize-space(text())='Minimal Deep Tech']",
+  nuDiscoGenreLocator: "//span[normalize-space(text())='Nu Disco']",
+  progressiveHouseGenreLocator: "//span[normalize-space(text())='Progressive House']",
+  techHouseGenreLocator: "//span[normalize-space(text())='Progressive House']",
+  technoGenrelocator: "//span[normalize-space(text())='Techno']",
+  verificationOfTrackInbox: "//span[contains(.,'Inboxes open for Bass House tracks')]",
+  
+
+  //These Locators are related to Studios Section
+  // firstStudioHeading: "//h3[normalize-space(text())='Kick & Bass']",
+};
